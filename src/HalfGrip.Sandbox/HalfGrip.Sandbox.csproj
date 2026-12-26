@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\sdk\HalfGrip.Mod.props" />
+  <Import Project="..\..\sdk\HalfGrip.Mod.targets" />
+  <PropertyGroup>
+    <AssemblyName>HalfGrip.Sandbox</AssemblyName>
+    <RootNamespace>HalfGrip.Sandbox</RootNamespace>
+    <Version>1.0.0</Version>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\sdk\HalfGrip.Mod.props" />
+  <Import Project="..\..\sdk\HalfGrip.Mod.targets" />
+  <PropertyGroup>
+    <AssemblyName>__ASSEMBLY_NAME__</AssemblyName>
+    <RootNamespace>__NAMESPACE__</RootNamespace>
+    <Version>1.0.0</Version>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+</Project>

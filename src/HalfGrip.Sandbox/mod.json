@@ -1,0 +1,11 @@
+{
+  "id": "halfgrip.sandbox",
+  "name": "Half Grip Sandbox",
+  "version": "1.0.0",
+  "author": "Ahmet",
+  "description": "Tam özellikli Sandbox modu: araç/silah/fizik ayarları, eşya üretici, yarış & düşman kontrolü, ekonomi, oyun alanı ve kayıt yedekleme. [F6]",
+  "entryAssembly": "HalfGrip.Sandbox.dll",
+  "entryType": "HalfGrip.Sandbox.SandboxMod",
+  "enabled": true,
+  "dependencies": []
+}

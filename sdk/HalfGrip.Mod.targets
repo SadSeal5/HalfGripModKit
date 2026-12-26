@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <HalfGripModLoaderProject>$(MSBuildThisFileDirectory)..\src\HalfGrip.ModLoader\HalfGrip.ModLoader.csproj</HalfGripModLoaderProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(HalfGripModLoaderProject)">
+      <Private>false</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="mod.json" Condition="Exists('mod.json')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
